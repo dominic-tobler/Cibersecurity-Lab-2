@@ -1,2 +1,1 @@
 pycryptodome==3.23.0
-cryptography==50.0.0
